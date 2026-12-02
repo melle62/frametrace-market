@@ -1,0 +1,24 @@
+name: Check the index
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: melle62/frametrace
+          path: frametrace
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - name: Download every listed commit and check it as the window does
+        run: python tools/check_index.py index.json frametrace
