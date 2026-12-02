@@ -5,14 +5,14 @@
       "id": "cs2-auto",
       "name": "Auto CS2 Benchmark",
       "repo": "melle62/frametrace-cs2-auto",
-      "ref": "f7741df81727d36ac274674b9bdc578516ef141d",
-      "version": "0.3.2",
-      "sha256": "e91f8903cd59c4f77a0f1786860f930b569173171792d37903e9628e5ffcd596",
+      "ref": "af7b0d1caa5bdaf3810f8ae1ba507382071f9c02",
+      "version": "0.4.0",
+      "sha256": "c68812316123ca20aa5c1dee45cbf623c1d5b5d7ecde00db19dd54013c1e3722",
       "games": [
         "cs2.exe"
       ],
-      "purpose": "Runs the Frametrace CS2 benchmark map again and again and records every run on its own, with CS2's own VProf report.",
-      "access": "launches CS2 through Steam with launch options (-condebug +map_workshop), reads CS2's console.log, checks which window is in front while it measures, closes the game window; changes no settings files and never touches the game process"
+      "purpose": "Runs the Frametrace CS2 benchmark map again and again and records every run on its own, with CS2's own VProf report. With settings ticked, it tests each one against your own settings, run by run.",
+      "access": "launches CS2 through Steam with launch options (-condebug +map_workshop), reads CS2's console.log, checks which window is in front while it measures, closes the game window; with settings ticked, backs up cs2_video.txt, changes one setting in it while CS2 is closed and puts it back; never touches the game process"
     }
   ]
 }
