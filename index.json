@@ -5,9 +5,9 @@
       "id": "cs2-auto",
       "name": "Auto CS2 Benchmark",
       "repo": "melle62/frametrace-cs2-auto",
-      "ref": "b75a254b2dfe74bb2269f8cec2804d2e889fc9ef",
-      "version": "0.4.1",
-      "sha256": "a4a591d1ab794b301c2526e6a7aaf5fc6f5a933788a12a739485f64a65e53cd6",
+      "ref": "1c5453e14a337932936abf8b2d059537177e363a",
+      "version": "0.4.2",
+      "sha256": "7dec0fee087cd8618836d138c4232d4c23287f0aab1a8665313b186572606f88",
       "games": [
         "cs2.exe"
       ],
