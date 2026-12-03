@@ -5,14 +5,14 @@
       "id": "cs2-auto",
       "name": "Auto CS2 Benchmark",
       "repo": "melle62/frametrace-cs2-auto",
-      "ref": "ad15f374e6d45255b6bdee57674d0ec7ff7afadc",
-      "version": "0.4.3",
-      "sha256": "6582111d6265978c438e234002903de5edaf0f77b751097d58ec257f7b22bb76",
+      "ref": "18039db52f87572a2b6fe2e70492a6c4521058f2",
+      "version": "0.5.0",
+      "sha256": "f47d1c73bdb237fd965c510b3ac22d2077f4be09102c942d10ac61f07b798aaa",
       "games": [
         "cs2.exe"
       ],
-      "purpose": "Runs the Frametrace CS2 benchmark map again and again and records every run on its own, with CS2's own VProf report. With settings ticked, it tests each one against your own settings, run by run.",
-      "access": "launches CS2 through Steam with launch options (-condebug +map_workshop), reads CS2's console.log, brings the CS2 window to the front and checks it stays there while it measures, closes the game window; with settings ticked, backs up cs2_video.txt, changes one setting in it while CS2 is closed and puts it back; never touches the game process"
+      "purpose": "Runs the Frametrace CS2 benchmark map and records every run on its own, with CS2's own VProf report. Its Capture planner tests the settings and values you pick against a baseline, in rounds or blocks, with a CS2 restart or a map reload between runs, and shows the plan and its time before you start.",
+      "access": "launches CS2 through Steam with launch options (-condebug +map_workshop), reads CS2's console.log, brings the CS2 window to the front and checks it stays there while it measures, closes the game window; with settings planned, backs up cs2_video.txt, writes the planned values in it while CS2 is closed and puts it back; never touches the game process"
     }
   ]
 }
