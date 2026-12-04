@@ -5,14 +5,14 @@
       "id": "cs2-auto",
       "name": "Auto CS2 Benchmark",
       "repo": "melle62/frametrace-cs2-auto",
-      "ref": "d74bc228d0970c62f41f94fc8683b80349ca93c1",
-      "version": "0.5.1",
-      "sha256": "6938813f72abf4477c4c98128da02dc3dcf44f8f76e2a358c329a878595c81d7",
+      "ref": "1491afc6c275b9a40c6327bb669731f9d0b9be3b",
+      "version": "0.6.0",
+      "sha256": "09ed2f9ef8e6c767a761fba935dbe179f55bb55c9adc0564aa55a794538d3017",
       "games": [
         "cs2.exe"
       ],
-      "purpose": "Runs the Frametrace CS2 benchmark map and records every run on its own, with CS2's own VProf report. Its Capture planner tests the settings and values you pick against a baseline, in rounds or blocks, with a CS2 restart or a map reload between runs, and shows the plan and its time before you start.",
-      "access": "launches CS2 through Steam with launch options (-condebug +map_workshop), reads CS2's console.log, brings the CS2 window to the front and checks it stays there while it measures, closes the game window; with settings planned, backs up cs2_video.txt, writes the planned values in it while CS2 is closed and puts it back; writes each plan's record in the captures folder (plans); never touches the game process"
+      "purpose": "Runs the Frametrace CS2 benchmark map, or a Workshop map you add to the Map list, and records every run on its own, with CS2's own VProf report. Its Capture planner tests the settings and values you pick against a baseline, in rounds or blocks, with a CS2 restart or a map reload between runs, and shows the plan and its time before you start.",
+      "access": "launches CS2 through Steam with launch options (-condebug +map_workshop) on the Frametrace map or a Workshop map you added, reads CS2's console.log and the Workshop item's folder, brings the CS2 window to the front and checks it stays there while it measures, closes the game window; with settings planned, backs up cs2_video.txt, writes the planned values in it while CS2 is closed and puts it back; writes each plan's record in the captures folder (plans); never touches the game process"
     }
   ]
 }
